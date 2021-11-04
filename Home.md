@@ -1,10 +1,10 @@
 Visit www.zettadb.com for user forums, resources, blogs, documents of Kunlun distributed DBMS modules.
 访问www.zettadb.com 登录昆仑数据库用户论坛，下载昆仑数据库文档，资源。
 
-Visit bugs.zettadb.com for bugs caught and/or fixed in Kunlun distributed DBMS modules.
+Visit [bug reports](bugs.zettadb.com) for bugs caught and/or fixed in Kunlun distributed DBMS modules, or report bugs. You can also report bugs and issues in [our github site](https://github.com/zettadb/kunlun/issues)
 访问bugs.zettadb.com 了解昆仑数据库发现和修复的bug。
 
-Visit downloads.zettadb.com for downloadable built binary programs and docker images of Kunlun distributed DBMS modules, as well as documentation, presentations and other resources of Kunlun project.
+Visit downloads.zettadb.com for downloadable built binary programs and docker images of Kunlun distributed DBMS modules, as well as documentation, presentations and other resources of Kunlun project. All blogs and docs in our website are also synced to the wiki site here.
 访问downloads.zettadb.com 下载昆仑数据库组件程序和docker镜像。
 
 Use QQ group ID(336525623) to join Kunlun DBMS user QQ group.
