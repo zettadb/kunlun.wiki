@@ -10,5 +10,8 @@ Visit downloads.zettadb.com for downloadable built binary programs and docker im
 Use QQ group ID(336525623) to join Kunlun DBMS user QQ group.
 使用QQ群号码（336525623）加入昆仑数据库用户QQ群。
 
+If you want to communicate with us, you are welcome to join our Slack channel, click the link to join: https://join.slack.com/t/kunlunusers/shared_invite/zt-yslip1ev-R9N~7UdsTKX~huPDtHZHEw
+
+
 Send email to kunlun@zettadb.com to contact us.
 
