@@ -1,7 +1,7 @@
 ## 前言
 
 
-上一篇讲述了KunlunDB的查询优化原理（[KunlunDB 查询优化（一）](http://zettadb.com:8181/api/b/edit/ "KunlunDB 查询优化（一）")），本篇讲述Project和Filter下推演示。
+上一篇讲述了KunlunBase的查询优化原理（[KunlunBase 查询优化（一）](http://zettadb.com:8181/api/b/edit/ "KunlunDB 查询优化（一）")），本篇讲述Project和Filter下推演示。
 
 
 
@@ -92,7 +92,7 @@ where c_middle='OE';
 ![](http://zettadb.com:8181/uploads/b/images/m_c3d3cd4b0c47a53159f9adbc8f82cbe7_r.png)
 
 
-KunlunDB 支持在查询条件中使用函数及各种复杂的条件
+KunlunBase 支持在查询条件中使用函数及各种复杂的条件
 explain select count(*) from customer1 
 where sqrt(c_discount)>0.5;
 
@@ -120,7 +120,7 @@ explain select c_id,c_first,c_middle from customer1；
  
 上面语句执行过程，remoteScan只返回字段c_id,c_first,c_middle数据到计算节点。
  
-KunlunDB支持字段上的函数及各种复杂条件的Project
+KunlunBase支持字段上的函数及各种复杂条件的Project
 ```json
 explain selectc_balance + c_ytd_payment  from customer1
 where c_id =20;
