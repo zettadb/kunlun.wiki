@@ -17,9 +17,9 @@
 - 可扩展性：支持业务弹性扩容。
 
  
-## KunlunDB在SaaS中的逻辑架构
+## KunlunBase在SaaS中的逻辑架构
 
-KunlunDB作为云原生分布式数据库，非常适合用在SaaS的应用场景中，下图是某SaaS软件服务上采用KunlunDB的逻辑架构。 
+KunlunBase作为云原生分布式数据库，非常适合用在SaaS的应用场景中，下图是某SaaS软件服务上采用KunlunBase的逻辑架构。 
 
 ![](http://zettadb.com:8181/uploads/b/images/m_c518d4d06add43880407f96b93905cfa_r.png)
  
@@ -34,6 +34,6 @@ KunlunDB作为云原生分布式数据库，非常适合用在SaaS的应用场�
 
 ## 结论
 
-正因为昆仑分布式数据库的独特架构（昆仑分布式数据库架构介绍可点击查看），使得KunlunDB在SaaS应用构建中可以起到很好的作用，俩者是非常契合的。
+正因为昆仑分布式数据库的独特架构（昆仑分布式数据库架构介绍可点击查看），使得KunlunBase在SaaS应用构建中可以起到很好的作用，俩者是非常契合的。
 
 ## THE END
