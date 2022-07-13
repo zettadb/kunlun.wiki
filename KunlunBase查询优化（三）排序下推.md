@@ -2,7 +2,7 @@
 
 
 
-前面2篇文章我们介绍KunlunDB的查询优化原理和Project和Filter下推演示（[KunlunDB 查询优化（一）](http://zettadb.com:8181/api/b/edit/ "KunlunDB 查询优化（一）")，[KunlunDB查询优化（二）Project和Filter下推](http://zettadb.com:8181/api/b/edit/ "KunlunDB查询优化（二）Project和Filter下推")），本节讲述排序查询优化之排序下推。
+前面2篇文章我们介绍KunlunBase的查询优化原理和Project和Filter下推演示（[KunlunDB 查询优化（一）](http://zettadb.com:8181/api/b/edit/ "KunlunDB 查询优化（一）")，[KunlunBase查询优化（二）Project和Filter下推](http://zettadb.com:8181/api/b/edit/ "KunlunDB查询优化（二）Project和Filter下推")），本节讲述排序查询优化之排序下推。
 
 
 
@@ -27,7 +27,7 @@ Sort下推的操作是异步方式，指令在各个数据节点并行执行，�
 
  
 
-为支持排序下推，需要在kunlunDB设置如下如下参数为true：
+为支持排序下推，需要在KunlunBase设置如下如下参数为true：
 
 `set enable_remote_orderby_pushdown=true;`
   
@@ -80,7 +80,7 @@ Sort下推的操作是异步方式，指令在各个数据节点并行执行，�
 
  
 
-复制下方链接登录kunlunDB在线体验系统：
+复制下方链接登录KunlunBase在线体验系统：
 
 [zettatech.tpddns.cn:8000/ci/index.php/Main/PGList](zettatech.tpddns.cn:8000/ci/index.php/Main/PGList "zettatech.tpddns.cn:8000/ci/index.php/Main/PGList")
 
@@ -90,7 +90,7 @@ Sort下推的操作是异步方式，指令在各个数据节点并行执行，�
 
  
 
-左边窗口是KunlunDB社区版本的执行信息（社区版不支持排序下推操作），右边窗口是KunlunDB企业版有下推操作的执行信息。
+左边窗口是KunlunBase社区版本的执行信息（社区版不支持排序下推操作），右边窗口是KunlunBase企业版有下推操作的执行信息。
 
 ![](http://zettadb.com:8181/uploads/b/images/m_d7c1f6b12343f80a10da4794c8e8c197_r.png)
 
