@@ -1,4 +1,4 @@
-**KunlunDB 支持大多数 PostgreSQL 功能，下文列出的功能点除外。**
+**KunlunBase 支持大多数 PostgreSQL 功能，下文列出的功能点除外。**
 
 ## 一、不支持的功能特性
 ### 1.	触发器
@@ -23,7 +23,7 @@
 
 ### 12.	`create index`高级功能
 
-**KunlunDB 不支持这些索引选项和功能：**
+**KunlunBase不支持这些索引选项和功能：**
 
 - 表达式作为索引字段
 - `partial index`（忽略某些数据行不为它们插入索引行）
